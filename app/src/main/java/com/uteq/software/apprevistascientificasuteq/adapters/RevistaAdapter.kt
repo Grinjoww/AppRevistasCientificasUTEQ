@@ -10,7 +10,9 @@ import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.uteq.software.apprevistascientificasuteq.IssuesActivity
 import com.uteq.software.apprevistascientificasuteq.R
+import com.uteq.software.apprevistascientificasuteq.limpio
 import com.uteq.software.apprevistascientificasuteq.models.Revista
+import com.uteq.software.apprevistascientificasuteq.mostrar
 
 class RevistaAdapter(private val datos: List<Revista>) :
     RecyclerView.Adapter<RevistaAdapter.Holder>() {
@@ -27,13 +29,14 @@ class RevistaAdapter(private val datos: List<Revista>) :
     override fun onBindViewHolder(h: Holder, pos: Int) {
         val x = datos[pos]
         h.titulo.text = x.nombre
-        h.sigla.text = x.sigla.uppercase()
-        h.descripcion.text = HtmlCompat.fromHtml(
-            x.descripcion, HtmlCompat.FROM_HTML_MODE_LEGACY
-        ).toString()
+        h.sigla.mostrar(x.sigla.limpio().uppercase())
+        h.descripcion.mostrar(
+            HtmlCompat.fromHtml(x.descripcion.limpio(), HtmlCompat.FROM_HTML_MODE_LEGACY)
+                .toString().replace(Regex("\\s+"), " ").trim()
+        )
         Glide.with(h.portada).load(x.portada)
-            .placeholder(android.R.drawable.ic_menu_gallery)
-            .error(android.R.drawable.ic_menu_gallery).into(h.portada)
+            .placeholder(R.drawable.ic_portada)
+            .error(R.drawable.ic_portada).into(h.portada)
         h.itemView.setOnClickListener {
             val i = Intent(it.context, IssuesActivity::class.java)
             i.putExtra("journal_id", x.id)

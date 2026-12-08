@@ -1,9 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">#17623B</item>
-        <item name="colorSecondary">#C7A30A</item>
-        <item name="android:statusBarColor">#17623B</item>
-        <item name="android:navigationBarColor">#F3F6F4</item>
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_verde_claro</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_verde_oscuro</item>
+        <item name="colorSecondary">@color/uteq_dorado</item>
+        <item name="colorSecondaryContainer">@color/uteq_dorado_claro</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_dorado_texto</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceContainerHigh">@color/white</item>
+        <item name="colorOnSurface">@color/uteq_texto</item>
+        <item name="colorOnSurfaceVariant">@color/uteq_texto_suave</item>
+        <item name="colorOutline">@color/uteq_borde</item>
+        <item name="android:windowBackground">@color/uteq_fondo</item>
+        <item name="android:statusBarColor">@color/uteq_verde</item>
+        <item name="android:navigationBarColor">@color/uteq_fondo</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_marginBottom">14dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeColor">@color/uteq_borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">#2217623B</item>
+    </style>
+
+    <style name="Etiqueta">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Dato">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/uteq_texto_suave</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="BotonVer">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/bg_boton_suave</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:textColor">@color/uteq_verde</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Portada" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
     </style>
 </resources>

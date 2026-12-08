@@ -31,4 +31,4 @@ object Api {
         is ParseError-> "Respuesta no compatible"
         else -> "No se pudo consultar el servicio"
     }
-}
+}

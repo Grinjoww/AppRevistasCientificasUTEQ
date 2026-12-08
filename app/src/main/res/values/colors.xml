@@ -2,4 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta institucional UTEQ -->
+    <color name="uteq_verde">#17623B</color>
+    <color name="uteq_verde_oscuro">#0F4529</color>
+    <color name="uteq_verde_claro">#E6F1EA</color>
+    <color name="uteq_dorado">#C7A30A</color>
+    <color name="uteq_dorado_claro">#FBF3D3</color>
+    <color name="uteq_dorado_texto">#6E5900</color>
+    <color name="uteq_fondo">#F3F6F4</color>
+    <color name="uteq_texto">#22382C</color>
+    <color name="uteq_texto_suave">#59675C</color>
+    <color name="uteq_borde">#D6E4D9</color>
+    <color name="uteq_sobre_verde">#D8EADF</color>
 </resources>

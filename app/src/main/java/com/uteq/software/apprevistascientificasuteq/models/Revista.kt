@@ -11,4 +11,4 @@ companion object {
         j.optString("description")
     )
     }
-}
+}

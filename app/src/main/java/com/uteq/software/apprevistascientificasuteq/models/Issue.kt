@@ -14,4 +14,4 @@ companion object {
             j.optString("doi"), j.optString("cover")
         )
     }
-}
+}

@@ -1,5 +1,6 @@
 package com.uteq.software.apprevistascientificasuteq.models
 
+import com.uteq.software.apprevistascientificasuteq.api.Enlaces
 import org.json.JSONObject
 data class Publicacion(
     val titulo: String, val seccion: String, val autores: String,
@@ -24,9 +25,10 @@ data class Publicacion(
             for (i in 0 until g.length()) {
                 val item = g.optJSONObject(i) ?: continue
                 val url = item.optString("UrlViewGalley")
-
+                if (item.optString("label").equals(tipo, true)
+                    && Enlaces.seguro(url)) return url
             }
             return ""
         }
     }
-}
+}
